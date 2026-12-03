@@ -42,7 +42,7 @@ An experimental microcontroller-based menu environment developed for the ESP32-S
 - Basic file operations using LittleFS
 - Written in C++ using the Arduino framework
 
-### [4CellDisplayArduino](https://github.com/kurunukoleh/4CellDisplayArduino)
+### [4DigitsDisplayArduino](https://github.com/kurunukoleh/4CellDisplayArduino)
 An Arduino project focused on controlling a four-digit seven-segment display.
 
 - Multiplexing
